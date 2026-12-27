@@ -29,6 +29,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [FreeToolHub](https://freetoolhub.org/) - Collection of 190+ free calculators and file utilities covering tax, finance, PDF and image work, no signup, runs client-side in the browser.
 - [BuildEstimate](https://buildestimate.xyz/) - Construction material calculators (concrete, brick, paint, tile, gravel) with bag counts and waste allowance in metric and imperial, no signup, calculations run client-side.
 
+- [HomeCostCalcPro](https://homecostcalcpro.com/) - Free home renovation cost calculators (drywall, paint, flooring, and more), no signup required.
+
 ## DevTools
 
 - [Diffchecker](https://www.diffchecker.com/) - Compare text, files, images, or JSON side-by-side; no signup required for standard diffs.
