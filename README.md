@@ -59,7 +59,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Corbelworks](https://corbelworks.pages.dev/tools/) - Free calculators for contractors and small businesses covering break-even billable rate, change-order cost, service-call minimums, late-invoice carrying cost, and bid go/no-go, no signup, runs client-side in the browser.
 - [Naratake Free Business Tools](https://naratake.com/en/tools) - 35 tools for small businesses covering QR codes, printable signs, menus, and pricing calculators, no signup, runs client-side in the browser.
 
-## Privacy
+- [Markup Calculator](https://markupcalculator.store/) - Browser pricing calculator that turns unit cost and markup into selling price, profit and margin, with US, UK, AU and ZA tax versions and no account required.
+- ## Privacy
 
 - [Bitwarden Password Generator](https://bitwarden.com/password-generator/) - Generates strong random passwords and passphrases, no signup, processed client-side in the browser.
 - [Have I Been Pwned](https://haveibeenpwned.com/) - Checks whether an email or password has appeared in a known data breach, no signup required for a lookup.
